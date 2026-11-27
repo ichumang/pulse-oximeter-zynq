@@ -1,0 +1,7 @@
+# host tools and tests (Python 3.10 or newer)
+numpy>=1.26
+scikit-learn>=1.4
+pyserial>=3.5
+pytest>=8.0
+hypothesis>=6.100
+gcovr>=7.0
