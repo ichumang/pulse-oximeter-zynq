@@ -1,5 +1,5 @@
 /* ring.h - single-producer / single-consumer queue of acq_sample_t.
- *
+ * 
  * Producer: timer interrupt. Consumer: main loop. No locks; each index is
  * written by exactly one side. A full queue drops the new sample and counts
  * it, so the interrupt never blocks.
