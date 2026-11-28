@@ -1,4 +1,4 @@
-/* test_spi.c - SPI access layer against the register model. */
+/* test_spi.c - SPI access layer against the register model. */ 
 #include <stddef.h>
 
 #include "fake_poxi.h"
