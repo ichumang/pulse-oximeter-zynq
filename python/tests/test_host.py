@@ -5,7 +5,7 @@ terminal and reads it with pyserial from the other end, i.e. the same code
 path the monitor uses with a USB-UART adapter. Here the frames come from the
 firmware's telemetry encoder; the core repository runs the same path with
 the stream of the complete firmware in the loop. A real device is only used
-with `pytest --hw-port /dev/ttyUSB0` (marker 'hw').
+with `pytest --hw-port /dev/ttyUSB0` (marker 'hw'). 
 """
 
 import io
