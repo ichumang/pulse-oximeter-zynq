@@ -6,7 +6,7 @@
  * Build: Vitis / Xilinx SDK standalone BSP with the poxi_regs IP in the
  * block design. In this repository the file is only compile-checked
  * against declaration stubs (make zynq-check); it has not been built with
- * the vendor tools or run on the board in this form.
+ * the vendor tools or run on the board in this form
  */
 #include <stddef.h>
 #include <stdint.h>
