@@ -1,5 +1,5 @@
 # Risk analysis excerpt: signal chain (ISO 14971 structure)
-
+ 
 Scope: hazards that the FPGA, firmware and host software can cause or
 control. Probability is not estimated: there is no field or hardware data.
 Status is *controlled* when a risk control exists and its verification
