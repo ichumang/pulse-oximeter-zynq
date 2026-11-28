@@ -1,4 +1,4 @@
-/* test_frontend.c - bring-up sequence, ISR behaviour, fault reaction. */
+/* test_frontend.c - bring-up sequence, ISR behaviour, fault reaction. */ 
 #include "afe_devices.h"
 #include "fake_poxi.h"
 #include "frontend.h"
