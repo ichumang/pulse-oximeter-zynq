@@ -1,5 +1,5 @@
 """Flag bits of the firmware's public interface, read from
-firmware/include/poxi_types.h so the host tools cannot drift from it."""
+firmware/include/poxi_types.h so the host tools cannot drift from it.""" 
 
 from __future__ import annotations
 
