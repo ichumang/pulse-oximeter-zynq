@@ -1,4 +1,4 @@
--- tb_poxi_regs.vhd
+-- tb_poxi_regs.vhd 
 --
 -- Self-checking testbench for the AXI4-Lite peripheral with three device
 -- models on the shared SPI bus:
