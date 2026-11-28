@@ -1,6 +1,6 @@
 """ctypes binding of the firmware's telemetry encoder (poxi_proto.c via
 firmware/host/proto_shim.c), so the host decoder is tested against the
-firmware's own code. Build: `make proto-lib`."""
+firmware's own code. Build: `make proto-lib`.""" 
 
 from __future__ import annotations
 
