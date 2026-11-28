@@ -1,5 +1,7 @@
 # pulse-oximeter-zynq
 
+[![ci](https://github.com/ichumang/pulse-oximeter-zynq/actions/workflows/ci.yml/badge.svg)](https://github.com/ichumang/pulse-oximeter-zynq/actions/workflows/ci.yml)
+
 Signal chain of a two-wavelength transmission pulse oximeter on a Xilinx
 Zynq-7000 (XC7Z020): a VHDL SPI peripheral for the analog front end,
 bare-metal C firmware, host tools, and the requirements, risk and
@@ -59,7 +61,7 @@ Runs in this repository (`make all`):
 | Static analysis (cppcheck), compile check of the Zynq glue | clean |
 | ML study: unreliable readings accepted by the firmware flag alone / by the flag AND a gradient-boosting model | 25 % / 16 %, at 79 % / 67 % availability |
 
-From the private core repository, commit `33a912b72257` (published results):
+From the private core repository, commit `986155b85a5d` (published results):
 
 | Check | Result |
 |---|---|
