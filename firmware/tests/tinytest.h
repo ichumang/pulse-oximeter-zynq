@@ -1,7 +1,7 @@
 /* tinytest.h - minimal test harness for host-side firmware tests.
  * Each check carries a requirement ID so that tools/trace.py can build the
  * traceability matrix from the test log.
- */
+ */ 
 #ifndef TINYTEST_H
 #define TINYTEST_H
 
