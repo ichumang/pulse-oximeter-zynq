@@ -1,5 +1,5 @@
 /* suites.h - test suites run by test_main.c (public modules; the
- * processing tests are in the core repository). */
+ * processing tests are in the core repository). */ 
 #ifndef SUITES_H
 #define SUITES_H
 
