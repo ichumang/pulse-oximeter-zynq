@@ -1,5 +1,5 @@
 /* frontend.h - bring-up and per-slot service of the analog front end.
- *
+ * 
  * frontend_slot_isr() is the body of the 2 ms timer interrupt:
  *   1. read the ADC (conversion of the slot that just ended)
  *   2. advance the acquisition schedule and switch the LEDs
