@@ -8,7 +8,7 @@
 --                    [2:1] DEV   01 = DAC, 10 = PGA, 11 = ADC
 --                    [3] CPOL  [4] CPHA  [5] LEN24 (0: 16 bit, 1: 24 bit)
 --   0x04 STATUS  R/W1C
---                    [0] BUSY          read only
+--                    [0] BUSY          read only 
 --                    [1] DONE          sticky, cleared by START or W1C
 --                    [2] OVERRUN       START written while busy (ignored)
 --                    [3] LED_CONFLICT  both LEDs requested (both forced off)
