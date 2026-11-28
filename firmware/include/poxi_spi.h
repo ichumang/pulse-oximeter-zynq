@@ -1,5 +1,5 @@
 /* poxi_spi.h - register-level access to the SPI front end.
- *
+ * 
  * All hardware access goes through poxi_bus_t, so the same code runs on the
  * Zynq (memory-mapped AXI) and on a host PC against a register model.
  */
