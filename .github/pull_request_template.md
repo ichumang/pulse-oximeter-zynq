@@ -1,7 +1,7 @@
 ## Change
 
 <!-- what and why -->
-
+ 
 ## Impact
 
 - Requirements affected (SWR-xx):
