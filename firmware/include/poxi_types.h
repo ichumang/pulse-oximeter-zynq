@@ -1,5 +1,5 @@
 /* poxi_types.h - data types shared by acquisition, processing, telemetry
- * and the host tools.
+ * and the host tools. 
  *
  * One acq_sample_t per acquisition cycle (125 Hz) goes from the timer
  * interrupt to the main loop; one ppg_result_t per sample comes out of the
