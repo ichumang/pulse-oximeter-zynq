@@ -1,4 +1,4 @@
-"""ML signal-quality experiment (offline, synthetic data).
+"""ML signal-quality experiment (offline, synthetic data). 
 
 Question: can a learned classifier flag untrustworthy SpO2 readings that the
 firmware's rule-based gate lets through (see 'Limits found' in
