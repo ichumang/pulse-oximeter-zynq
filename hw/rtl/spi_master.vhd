@@ -12,7 +12,7 @@
 -- first bit on MOSI and the last bit sampled from MISO ends up in rx_data(0).
 --
 -- A start request while busy = '1' is ignored here. The register block
--- reports it to software as an overrun.
+-- reports it to software as an overrun. 
 
 library ieee;
 use ieee.std_logic_1164.all;
