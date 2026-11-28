@@ -3,7 +3,7 @@
     python -m poxi.host --port /dev/ttyUSB0 [--baud 115200] [--seconds 60] [--csv raw.csv]
 
 Display rule (risk control): HR and SpO2 are printed only for frames with
-the VALID flag. Every other frame prints '---' and the reason flags, so a
+the VALID flag. Every other frame prints '---' and the reason flags, so a 
 blocked reading can never be mistaken for a measurement.
 """
 
