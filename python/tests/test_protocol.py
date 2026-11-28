@@ -1,6 +1,6 @@
 """Telemetry framing: the firmware's C encoder against the host decoder,
 including fuzzing. The encoder is poxi_proto.c, loaded through
-firmware/host/proto_shim.c (build/libpoxi_proto.so)."""
+firmware/host/proto_shim.c (build/libpoxi_proto.so).""" 
 
 import pytest
 from hypothesis import given, settings
