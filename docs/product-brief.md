@@ -1,6 +1,6 @@
 # Product brief: signal-chain increment
 
-## Problem
+## Problem 
 
 The prototype acquired and plotted the PPG waveform but did not compute
 SpO2 or pulse rate, and a review found defects that would make any such
