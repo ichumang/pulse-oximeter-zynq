@@ -1,5 +1,5 @@
 /* afe_devices.h - command words for the analog front-end devices.
- *
+ * 
  * Pure functions: they only build SPI frames, the transfer is done by
  * poxi_spi_xfer(). Bit layouts follow the device datasheets:
  *   AD5624R  quad 12-bit DAC
