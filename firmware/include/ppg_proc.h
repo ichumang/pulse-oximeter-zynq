@@ -1,5 +1,5 @@
 /* ppg_proc.h - PPG processing: filtering, beat detection, HR, R, SpO2, SQI.
- *
+ * 
  * Input:  one acq_sample_t per cycle (125 Hz), ambient-corrected inside.
  * Output: ppg_result_t, updated on every sample.
  *
