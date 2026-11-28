@@ -1,4 +1,4 @@
--- tb_spi_master.vhd
+-- tb_spi_master.vhd 
 --
 -- Self-checking testbench for spi_master.
 -- All four SPI modes x frame lengths 8/16/24/32 x 4 random words.
