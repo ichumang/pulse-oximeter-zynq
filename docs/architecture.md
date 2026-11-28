@@ -1,5 +1,5 @@
 # Architecture
-
+ 
 ## Signal chain
 
 ```mermaid
