@@ -1,4 +1,4 @@
-/* proto_shim.c - see proto_shim.h */
+/* proto_shim.c - see proto_shim.h */ 
 #include "proto_shim.h"
 
 #include "poxi_proto.h"
