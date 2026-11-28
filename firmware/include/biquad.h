@@ -1,4 +1,4 @@
-/* biquad.h - 2nd-order IIR section, transposed direct form II.
+/* biquad.h - 2nd-order IIR section, transposed direct form II. 
  *
  *   y[n]  = b0 x[n] + s1
  *   s1    = b1 x[n] - a1 y[n] + s2
