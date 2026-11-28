@@ -1,4 +1,4 @@
-"""Build the traceability matrix and the verification summary from test logs.
+"""Build the traceability matrix and the verification summary from test logs. 
 
 Inputs (produced by `make fw-test hw-sim py-test coverage`):
   build/fw_tests.log          C unit tests       "PASS SWR-03 file:line expr"
