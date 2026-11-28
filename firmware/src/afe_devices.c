@@ -1,4 +1,4 @@
-/* afe_devices.c */
+/* afe_devices.c  */
 #include "afe_devices.h"
 
 uint32_t ad5624r_word(uint32_t cmd, uint32_t addr, uint32_t data16)
