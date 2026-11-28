@@ -1,4 +1,4 @@
-"""Mutation check for the SPI testbench.
+"""Mutation check for the SPI testbench. 
 
 Applies small faults to spi_master.vhd and verifies that tb_spi_master
 fails for each of them. A testbench that passes a broken design is useless.
