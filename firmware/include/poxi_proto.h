@@ -1,5 +1,5 @@
 /* poxi_proto.h - UART telemetry frames.
- *
+ * 
  *   SOF(0xA5) TYPE SEQ_L SEQ_H LEN PAYLOAD[LEN] CRC_H CRC_L
  *
  * CRC-16/CCITT-FALSE (poly 0x1021, init 0xFFFF) over TYPE..PAYLOAD.
