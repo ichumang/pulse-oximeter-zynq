@@ -1,4 +1,4 @@
-/* acq.h - LED / ADC acquisition schedule.
+/* acq.h - LED / ADC acquisition schedule. 
  *
  * Called once per 2 ms slot from the timer interrupt. Four slots form one
  * cycle, so every channel is sampled at 125 Hz:
