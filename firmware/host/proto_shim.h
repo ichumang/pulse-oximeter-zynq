@@ -1,6 +1,6 @@
 /* proto_shim.h - flat C interface to the telemetry encoder (poxi_proto.c)
  * for the host-side tests (python/poxi/proto_c.py). Host build only. */
-#ifndef PROTO_SHIM_H
+#ifndef PROTO_SHIM_H 
 #define PROTO_SHIM_H
 
 #include <stddef.h>
