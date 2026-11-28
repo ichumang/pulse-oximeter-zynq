@@ -2,7 +2,7 @@
 # SIL characterisation (synthetic signals)
 
 Firmware C code (acquisition ISR, processing, framing) driven slot by slot through the register model. Signals from the synthetic signal model (`python/poxi/ppg.py`, core repository). Default scenario: HR 72 bpm, SpO2 97 %, IR perfusion index 2 %, noise 1 ADC code rms, ambient 150 codes. A valid reading is *outside tolerance* if it differs by more than 2 bpm or 1 SpO2 points from the scenario value.
-
+ 
 ## Heart rate
 
 | HR set (bpm) | max error of valid readings (bpm) | first valid reading after start (s) |
