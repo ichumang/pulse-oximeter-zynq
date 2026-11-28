@@ -1,6 +1,6 @@
 # Build, tests and simulation of the public part of the project.
 # `make all` runs everything CI runs and fails on the first failing step.
-
+ 
 CC      ?= gcc
 PYTHON  ?= python3
 GHDL    ?= ghdl
