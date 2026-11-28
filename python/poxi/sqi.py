@@ -1,5 +1,5 @@
 """Evaluation of the ML signal-quality experiment on the published data set
-(data/sqi_dataset.npz): firmware VALID flag against two learned gates.
+(data/sqi_dataset.npz): firmware VALID flag against two learned gates. 
 
 A gate *accepts* a reading. Per gate: the share of unreliable readings it
 accepts (missed) and the share of reliable readings it accepts (availability).
