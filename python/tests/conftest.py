@@ -1,4 +1,4 @@
-"""Shared fixtures and the requirement markers used for traceability.
+"""Shared fixtures and the requirement markers used for traceability. 
 
 Each test is tagged with @pytest.mark.req("SWR-xx", ...). After the run, the
 mapping test -> requirements -> outcome is written to build/py_trace.json and
