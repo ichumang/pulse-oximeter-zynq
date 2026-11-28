@@ -1,7 +1,7 @@
 /* fake_poxi.h - register-level model of the poxi_regs peripheral for host
  * tests. Behaviour follows hw/rtl/poxi_regs.vhd: BUSY for a few status
  * polls after START, OVERRUN on START while busy, CFG_ERR on DEV = 00,
- * LED interlock. Fault injection: 'hang' keeps BUSY set forever.
+ * LED interlock. Fault injection: 'hang' keeps BUSY set forever. 
  */
 #ifndef FAKE_POXI_H
 #define FAKE_POXI_H
