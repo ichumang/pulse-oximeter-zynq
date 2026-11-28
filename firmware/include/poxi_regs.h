@@ -1,5 +1,5 @@
 /* poxi_regs.h - register map of the poxi_regs AXI4-Lite peripheral.
- * Must match hw/rtl/poxi_regs.vhd.
+ * Must match hw/rtl/poxi_regs.vhd. 
  */
 #ifndef POXI_REGS_H
 #define POXI_REGS_H
