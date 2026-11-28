@@ -1,6 +1,6 @@
 /* test_afe.c - command words of the analog front-end devices.
  * Expected values are the words that ran on the prototype hardware, decoded
- * against the datasheet bit layouts (see docs/prototype-review.md).
+ * against the datasheet bit layouts (see docs/prototype-review.md). 
  */
 #include "afe_devices.h"
 #include "tinytest.h"
