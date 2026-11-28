@@ -1,4 +1,4 @@
--- spi_slave_model.vhd  (simulation only)
+-- spi_slave_model.vhd  (simulation only) 
 --
 -- Behavioural SPI slave used by the testbenches. It is described by the
 -- datasheet edge behaviour of the device rather than by CPOL/CPHA:
