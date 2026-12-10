@@ -14,7 +14,7 @@ Regenerate with `make all`. CI keeps the logs of every run as a build artifact.
 | Static analysis | cppcheck warning/style/performance/portability | clean (build fails otherwise) |
 | Zynq glue | compile check against BSP declaration stubs | compiles; not built with vendor tools, not run |
 
-## Private core repository (commit `986155b85a5d`)
+## Private core repository (commit `d42d5f397d8c`)
 
 Published summary of its `make all`; the sources are not in this repository.
 

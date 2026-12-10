@@ -61,7 +61,7 @@ Runs in this repository (`make all`):
 | Static analysis (cppcheck), compile check of the Zynq glue | clean |
 | ML study: unreliable readings accepted by the firmware flag alone / by the flag AND a gradient-boosting model | 25 % / 16 %, at 79 % / 67 % availability |
 
-From the private core repository, commit `986155b85a5d` (published results):
+From the private core repository, commit `d42d5f397d8c` (published results):
 
 | Check | Result |
 |---|---|
